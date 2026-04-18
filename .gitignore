@@ -9,9 +9,5 @@ wheels/
 # Virtual environments
 .venv
 .env
-.claude
-assets
+# .claude
 guide.txt
-output
-rfps
-DESIGN.md

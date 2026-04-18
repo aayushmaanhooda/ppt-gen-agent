@@ -1,0 +1,14 @@
+We are a regional health network operating across 6 hospitals and 22 community clinics. Our current patient records system is fragmented across three legacy platforms, creating significant clinical risk and administrative overhead. We are seeking proposals for a unified, cloud-based EHR platform that can consolidate patient data, support clinician workflows, and integrate with our pathology, radiology, and billing systems.
+
+At present, ward staff manually reconcile patient records across systems, and there is no real-time visibility into bed availability, medication history, or discharge planning. We also lack a patient-facing portal. We want to understand vendor capabilities around interoperability (HL7 FHIR), data migration, clinical decision support, and compliance with Australian healthcare privacy obligations (My Health Record, Privacy Act).
+
+Reporting and analytics are a priority — particularly around readmission rates, length of stay, and preventive care tracking. We are open to SaaS or hybrid deployment models. Security accreditation (ISO 27001, IRAP) will be a key evaluation criterion.
+Key areas of interest
+EHR / EMR platform
+HL7 FHIR interoperability
+Data migration
+Patient portal
+Clinical decision support
+IRAP / ISO 27001
+Reporting & analytics
+My Health Record integratio

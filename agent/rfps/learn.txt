@@ -1,0 +1,12 @@
+Pinnacle Group employs approximately 3,800 staff across 60+ retail locations and two distribution centres. Compliance training — covering WHS, food handling, anti-bribery, privacy obligations, and onboarding — is currently delivered through a mix of paper-based sign-off sheets, ad hoc face-to-face sessions, and a legacy LMS that cannot support mobile access or automated completions tracking.
+
+We are seeking a modern LMS that supports mobile-first learning, automated enrolment and reminders, completion reporting by location and role, and the ability to build or import SCORM-compliant content. Given our workforce profile (high turnover, casual and part-time staff, varied digital literacy), ease of use is critical. Multi-language support would be a strong advantage.
+
+HR system integration (Employment Hero) is required for automatic user provisioning. We also need robust audit-trail reporting for regulatory purposes — particularly for WHS and food safety obligations. We are open to vendors who can also provide off-the-shelf compliance content libraries as an add-on.
+Key areas of interest
+Mobile-first LMS
+SCORM / xAPI support
+Automated enrolment
+Completion & compliance reporting
+Employment Hero integration
+Multi-language support

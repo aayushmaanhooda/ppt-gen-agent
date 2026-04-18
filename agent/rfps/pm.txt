@@ -1,0 +1,14 @@
+Halcyon Civil Group manages infrastructure projects across Queensland and Northern NSW, with an active portfolio of 18 concurrent projects ranging from road upgrades to water treatment facilities. Our project delivery is currently managed through a combination of spreadsheets, email, and an outdated on-premise project tool that offers no mobile access for field teams.
+
+We are looking for a cloud-based project management platform that supports scheduling (Gantt, critical path), subcontractor management, document control, and real-time field reporting via mobile. Integration with our accounting system (MYOB Advanced) and tendering software is essential. We also need robust RFI/submittal workflows and the ability to track variations and change orders formally.
+
+A key goal is improving forecasting — particularly around cost-to-complete, labour utilisation, and milestone tracking. The platform should support multiple simultaneous projects with role-based access for project managers, site supervisors, and executives. We are not looking to build custom software — we want a proven, configurable solution with strong local support.
+Key areas of interest
+Project scheduling (Gantt / CPM)
+Mobile field reporting
+Document control
+Subcontractor management
+MYOB Advanced integration
+RFI / submittal workflows
+Cost forecasting
+Change order management
