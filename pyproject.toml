@@ -4,4 +4,18 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi>=0.135.3",
+    "langchain>=1.2.15",
+    "langchain-anthropic>=1.4.0",
+    "langchain-tavily>=0.2.17",
+    "langgraph>=1.1.6",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.44.0",
+    "python-pptx>=1.0.2",
+    "cairosvg>=2.7.1",
+    "Pillow>=10.4.0",
+    "requests>=2.32.0",
+    "modal>=1.4.1",
+    "openai>=2.32.0",
+]

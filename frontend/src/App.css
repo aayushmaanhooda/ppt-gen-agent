@@ -1,0 +1,371 @@
+/* ── Reset & base ─────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: #f5f7fa;
+  color: #1a1a2e;
+  line-height: 1.6;
+}
+
+/* ── App shell ────────────────────────────────────── */
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #1a3c6e;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+
+/* ── Input section ────────────────────────────────── */
+.input-section {
+  background: #fff;
+  border: 1px solid #e0e4ea;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.input-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.input-header label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.input-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+textarea {
+  width: 100%;
+  font-family: "SF Mono", "Fira Code", monospace;
+  font-size: 0.82rem;
+  padding: 0.75rem;
+  border: 1px solid #d0d5dd;
+  border-radius: 6px;
+  resize: vertical;
+  background: #fafbfc;
+  color: #1a1a2e;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #1a3c6e;
+  box-shadow: 0 0 0 2px rgba(26, 60, 110, 0.15);
+}
+
+select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #d0d5dd;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* ── Buttons ──────────────────────────────────────── */
+.btn-primary {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.5rem;
+  background: #1a3c6e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.15s;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #15325c;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  padding: 0.4rem 0.9rem;
+  background: #fff;
+  color: #1a3c6e;
+  border: 1px solid #1a3c6e;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #f0f4fa;
+}
+
+.btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ── Messages ─────────────────────────────────────── */
+.error {
+  margin-top: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.success {
+  padding: 0.6rem 0.8rem;
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ── Result section ───────────────────────────────── */
+.result-section {
+  margin-top: 1.5rem;
+  background: #fff;
+  border: 1px solid #e0e4ea;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.result-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.result-actions .btn-primary {
+  margin-top: 0;
+}
+
+/* ── Preview section ──────────────────────────────── */
+.preview-section {
+  margin-top: 1.5rem;
+}
+
+.preview-section h2 {
+  font-size: 1.15rem;
+  color: #1a3c6e;
+  margin-bottom: 1rem;
+}
+
+.slides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.slide-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #e0e4ea;
+  border-radius: 8px;
+  padding: 1.25rem 1rem 1rem 1rem;
+  min-height: 140px;
+}
+
+.slide-number {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.6rem;
+  background: #1a3c6e;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide-card h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  padding-right: 1.5rem;
+  color: #1a3c6e;
+}
+
+.slide-card ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+.slide-card li {
+  margin-bottom: 0.2rem;
+}
+
+.image-badge {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  background: #e8a838;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+/* ── Design-picker modal ──────────────────────────── */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 50;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.modal-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.75rem 1.75rem 1.25rem;
+  width: 100%;
+  max-width: 560px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+  animation: slideUp 0.18s ease-out;
+}
+
+.modal-card h2 {
+  font-size: 1.2rem;
+  color: #1a3c6e;
+  margin-bottom: 0.25rem;
+}
+
+.modal-sub {
+  color: #666;
+  font-size: 0.88rem;
+  margin-bottom: 1.25rem;
+}
+
+.design-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.design-card {
+  text-align: left;
+  background: #fff;
+  border: 1px solid #e0e4ea;
+  border-radius: 10px;
+  padding: 1rem;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    transform 0.08s,
+    box-shadow 0.15s;
+}
+
+.design-card:hover {
+  border-color: #1a3c6e;
+  box-shadow: 0 4px 14px rgba(26, 60, 110, 0.12);
+  transform: translateY(-1px);
+}
+
+.design-swatches {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 0.6rem;
+}
+
+.swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.design-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 0.2rem;
+}
+
+.design-desc {
+  font-size: 0.8rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+.modal-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 520px) {
+  .design-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

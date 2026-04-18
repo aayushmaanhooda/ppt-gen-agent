@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+.env
+.claude
+assets
+guide.txt
+output
+rfps
+DESIGN.md
